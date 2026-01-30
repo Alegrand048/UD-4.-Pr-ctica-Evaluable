@@ -5,7 +5,6 @@ import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoDatabase;
 import com.mongodb.client.model.Filters;
 import org.bson.Document;
-import java.util.Arrays;
 
 /**
  *
@@ -34,27 +33,24 @@ public class Llavero {
         Document llave1 = new Document("idLlave", "LL-001")
                 .append("zona", "Almacen")
                 .append("copiaNumero", 1)
-                .append("disponible", false)
-                .append("permisos", Arrays.asList("Admin", "Almacen"));
+                .append("disponible", false);
 
         Document llave2 = new Document("idLlave", "LL-002")
                 .append("zona", "Oficina Principal")
                 .append("copiaNumero", 1)
-                .append("disponible", true)
-                .append("permisos", Arrays.asList("Recepcion"));
+                .append("disponible", true);
 
         Document llave3 = new Document("idLlave", "LL-003")
                 .append("zona", "Almacen")
                 .append("copiaNumero", 2)
-                .append("disponible", true)
-                .append("permisos", Arrays.asList("Almacen"));
+                .append("disponible", true);
 
         coleccionLlaves.insertOne(llave1);
         coleccionLlaves.insertOne(llave2);
         coleccionLlaves.insertOne(llave3);
 
         Document prestamo1 = new Document("idLlave", "LL-001")
-                .append("empleado", "Juan Pérez")
+                .append("empleado", "Alex Betanzos")
                 .append("fechaSalida", new java.util.Date())
                 .append("devuelta", false);
 
