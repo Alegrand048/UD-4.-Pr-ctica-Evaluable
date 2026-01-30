@@ -14,14 +14,12 @@ public class Llave {
     private String zona;
     private int copiaNumero;
     private boolean disponible;
-    private List<String> permisos;
 
-    public Llave(String idLlave, String zona, int copiaNumero, boolean disponible, List<String> permisos) {
+    public Llave(String idLlave, String zona, int copiaNumero, boolean disponible) {
         this.idLlave = idLlave;
         this.zona = zona;
         this.copiaNumero = copiaNumero;
         this.disponible = disponible;
-        this.permisos = permisos;
     }
 
     public String getIdLlave() {
@@ -54,13 +52,5 @@ public class Llave {
 
     public void setDisponible(boolean disponible) {
         this.disponible = disponible;
-    }
-
-    public List<String> getPermisos() {
-        return permisos;
-    }
-
-    public void setPermisos(List<String> permisos) {
-        this.permisos = permisos;
     }
 }
